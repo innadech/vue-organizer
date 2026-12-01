@@ -1,5 +1,11 @@
 <script>
-export default {}
+import CategoryItem from './CategoryItem.vue'
+
+export default {
+  components: { CategoryItem },
+
+  props: ['categories'],
+}
 </script>
 
 <template>

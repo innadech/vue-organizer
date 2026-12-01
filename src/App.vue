@@ -1,5 +1,9 @@
 <script>
-export default {}
+import CategoryWidget from './components/category/CategoryWidget.vue'
+
+export default {
+  components: { CategoryWidget },
+}
 </script>
 
 <template>
