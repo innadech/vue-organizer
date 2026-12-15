@@ -11,7 +11,7 @@ export default {
         {
           id: 101,
           name: 'Smartphones',
-          items: [
+          stuffs: [
             { id: 1001, name: 'iPhone 15' },
             { id: 1002, name: 'Samsung Galaxy S25' },
             { id: 1003, name: 'Google Pixel 8' },
