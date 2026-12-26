@@ -11,10 +11,10 @@ export default {
         {
           id: 100,
           name: 'Smartphones',
-          items: [
-            { id: 1, name: 'iPhone 15' },
-            { id: 2, name: 'Samsung Galaxy S25' },
-            { id: 3, name: 'Google Pixel 8' },
+          stuffs: [
+            { id: 1, caption: 'iPhone 15' },
+            { id: 2, caption: 'Samsung Galaxy S25' },
+            { id: 3, caption: 'Google Pixel 8' },
           ],
         },
       ],

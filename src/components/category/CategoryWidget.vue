@@ -10,11 +10,11 @@ export default {
       categories: [
         {
           id: 101,
-          name: 'Smartphones',
+          caption: 'Smartphones',
           stuffs: [
-            { id: 1001, name: 'iPhone 15' },
-            { id: 1002, name: 'Samsung Galaxy S25' },
-            { id: 1003, name: 'Google Pixel 8' },
+            { id: 1001, caption: 'iPhone 15' },
+            { id: 1002, caption: 'Samsung Galaxy S25' },
+            { id: 1003, caption: 'Google Pixel 8' },
           ],
         },
       ],
@@ -29,6 +29,6 @@ export default {
 
     <CategoryList v-bind:categories="categories" />
 
-    <CategorySubmitter v-on:category-submitted="console.log" />
+    <CategorySubmitter v-on:category-submitted="categories.push($event)" />
   </div>
 </template>
